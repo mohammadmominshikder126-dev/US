@@ -1,0 +1,6 @@
+{
+  "name": "NEXTEARN NEWS",
+  "description": "NEXTEARN NEWS — International breaking news, business, technology, science, health, sports, and global market coverage. Grow Together, Earn Together.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
