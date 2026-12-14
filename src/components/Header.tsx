@@ -32,7 +32,7 @@ interface HeaderProps {
 }
 
 const TRENDING_SHORTCUTS: { label: string; articleId: string }[] = [
-  { label: 'NEXTEARN × INDITEX', articleId: 'top-2-nextearn-inditex-poster' },
+  { label: 'NEXTEARN Official', articleId: 'hero-nextearn-official-announcement' },
   { label: 'Google Play Dec 20', articleId: 'top-4-nextearn-google-play-launch' },
   { label: 'Arsenal 4–1', articleId: 'top-3-football-news' },
   { label: 'Trump–Xi G20', articleId: 'top-5-g20-trump-xi' },
